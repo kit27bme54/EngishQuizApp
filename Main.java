@@ -10,7 +10,7 @@ public class Main {
 
         System.out.println("===== ENGLISH QUIZ APPLICATION =====");
 
-        // Question 1
+        
         System.out.println("\n1. Choose the correct spelling:");
         System.out.println("A. Enviroment");
         System.out.println("B. Environment");
@@ -23,7 +23,7 @@ public class Main {
             score++;
         }
 
-        // Question 2
+    
         System.out.println("\n2. What is the synonym of 'Happy'?");
         System.out.println("A. Sad");
         System.out.println("B. Angry");
@@ -36,7 +36,7 @@ public class Main {
             score++;
         }
 
-        // Question 3
+        
         System.out.println("\n3. Fill in the blank:");
         System.out.println("She ____ going to school.");
         System.out.println("A. is");
@@ -50,7 +50,7 @@ public class Main {
             score++;
         }
 
-        // Final Score
+        
         System.out.println("\n===== QUIZ COMPLETED =====");
         System.out.println("Your Score: " + score + "/3");
 
